@@ -1,0 +1,333 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2113.65">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; min-height: 14.0px}
+    p.p3 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px 'Apple Color Emoji'}
+    span.s1 {font: 12.0px 'Apple Color Emoji'}
+  </style>
+</head>
+<body>
+<p class="p1">&lt;!DOCTYPE html&gt;</p>
+<p class="p1">&lt;html lang="en"&gt;</p>
+<p class="p1">&lt;head&gt;</p>
+<p class="p1">&lt;meta charset="UTF-8"&gt;</p>
+<p class="p1">&lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;title&gt;Special Date Invitation <span class="s1">❤️</span>&lt;/title&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;style&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">*{</p>
+<p class="p1">margin:0;</p>
+<p class="p1">padding:0;</p>
+<p class="p1">box-sizing:border-box;</p>
+<p class="p1">font-family:'Trebuchet MS',sans-serif;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">body{</p>
+<p class="p1">background:linear-gradient(135deg,#ffdde1,#ee9ca7);</p>
+<p class="p1">min-height:100vh;</p>
+<p class="p1">overflow:hidden;</p>
+<p class="p1">text-align:center;</p>
+<p class="p1">color:white;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.page{</p>
+<p class="p1">display:none;</p>
+<p class="p1">padding:30px 20px;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.active{</p>
+<p class="p1">display:block;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">h1{</p>
+<p class="p1">font-size:2rem;</p>
+<p class="p1">margin-bottom:20px;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">h2{</p>
+<p class="p1">margin:20px 0;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.photo{</p>
+<p class="p1">width:250px;</p>
+<p class="p1">max-width:90%;</p>
+<p class="p1">border-radius:20px;</p>
+<p class="p1">box-shadow:0 0 20px rgba(255,255,255,.5);</p>
+<p class="p1">margin:20px auto;</p>
+<p class="p1">display:block;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">button{</p>
+<p class="p1">padding:15px 30px;</p>
+<p class="p1">margin:10px;</p>
+<p class="p1">border:none;</p>
+<p class="p1">border-radius:30px;</p>
+<p class="p1">font-size:18px;</p>
+<p class="p1">cursor:pointer;</p>
+<p class="p1">transition:.3s;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.yes{</p>
+<p class="p1">background:#ff3366;</p>
+<p class="p1">color:white;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.maybe{</p>
+<p class="p1">background:#ff8fab;</p>
+<p class="p1">color:white;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.no{</p>
+<p class="p1">background:#666;</p>
+<p class="p1">color:white;</p>
+<p class="p1">position:relative;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.option{</p>
+<p class="p1">display:block;</p>
+<p class="p1">width:280px;</p>
+<p class="p1">max-width:90%;</p>
+<p class="p1">margin:15px auto;</p>
+<p class="p1">background:#ff4d6d;</p>
+<p class="p1">color:white;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">input[type=date]{</p>
+<p class="p1">padding:15px;</p>
+<p class="p1">border:none;</p>
+<p class="p1">border-radius:10px;</p>
+<p class="p1">font-size:18px;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.heart{</p>
+<p class="p1">position:absolute;</p>
+<p class="p1">bottom:-20px;</p>
+<p class="p1">color:#ff3366;</p>
+<p class="p1">animation:float 8s linear infinite;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">@keyframes float{</p>
+<p class="p1">0%{</p>
+<p class="p1">transform:translateY(0);</p>
+<p class="p1">opacity:1;</p>
+<p class="p1">}</p>
+<p class="p1">100%{</p>
+<p class="p1">transform:translateY(-110vh);</p>
+<p class="p1">opacity:0;</p>
+<p class="p1">}</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.result{</p>
+<p class="p1">font-size:1.5rem;</p>
+<p class="p1">line-height:2.2rem;</p>
+<p class="p1">padding:20px;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;/style&gt;</p>
+<p class="p1">&lt;/head&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;body&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;audio autoplay loop&gt;</p>
+<p class="p1">&lt;source src="music.mp3" type="audio/mpeg"&gt;</p>
+<p class="p1">&lt;/audio&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;!-- PAGE 1 --&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div id="page1" class="page active"&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;img src="couple.jpg" class="photo"&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;h1&gt;</p>
+<p class="p1"><span class="s1">❤️</span> Dear &lt;span id=“glory”&gt;&lt;/span&gt; <span class="s1">❤️</span></p>
+<p class="p1">&lt;/h1&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;h2&gt;</p>
+<p class="p1">Would you like to go on a special date with</p>
+<p class="p1">&lt;span id=“navaneeth”&gt;&lt;/span&gt;?</p>
+<p class="p3">🥰</p>
+<p class="p1">&lt;/h2&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;button class="yes" onclick="showCalendar()"&gt;</p>
+<p class="p1">Yes <span class="s1">❤️</span></p>
+<p class="p1">&lt;/button&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;button class="maybe" onclick="showCalendar()"&gt;</p>
+<p class="p1">Maybe <span class="s1">😊</span></p>
+<p class="p1">&lt;/button&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;button id="noBtn" class="no"&gt;</p>
+<p class="p1">No <span class="s1">😜</span></p>
+<p class="p1">&lt;/button&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;!-- PAGE 2 --&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div id="page2" class="page"&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;h1&gt;Pick Our Date <span class="s1">📅</span>&lt;/h1&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;input type="date" id="datePicker"&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;br&gt;&lt;br&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;button class="yes" onclick="goActivities()"&gt;</p>
+<p class="p1">Continue <span class="s1">❤️</span></p>
+<p class="p1">&lt;/button&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;!-- PAGE 3 --&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div id="page3" class="page"&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;h1&gt;Choose Our Adventure <span class="s1">❤️</span>&lt;/h1&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;button class="option"</p>
+<p class="p1">onclick="finish('Long Drive <span class="s1">🚗</span>')"&gt;</p>
+<p class="p1">Long Drive <span class="s1">🚗</span></p>
+<p class="p1">&lt;/button&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;button class="option"</p>
+<p class="p1">onclick="finish('Walking <span class="s1">🚶</span>')"&gt;</p>
+<p class="p1">Walking <span class="s1">🚶</span></p>
+<p class="p1">&lt;/button&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;button class="option"</p>
+<p class="p1">onclick="finish('Breakfast <span class="s1">☕</span>')"&gt;</p>
+<p class="p1">Breakfast <span class="s1">☕</span></p>
+<p class="p1">&lt;/button&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;button class="option"</p>
+<p class="p1">onclick="finish('Lunch <span class="s1">🍽️</span>')"&gt;</p>
+<p class="p1">Lunch <span class="s1">🍽️</span></p>
+<p class="p1">&lt;/button&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;button class="option"</p>
+<p class="p1">onclick="finish('Dinner <span class="s1">🌙</span>')"&gt;</p>
+<p class="p1">Dinner <span class="s1">🌙</span></p>
+<p class="p1">&lt;/button&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;!-- PAGE 4 --&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div id="page4" class="page"&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;h1&gt;Yayyyy <span class="s1">❤️</span>&lt;/h1&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div class="result" id="result"&gt;&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;script&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">const wifeName=“Glory”;</p>
+<p class="p1">const yourName="Navaneeth";</p>
+<p class="p2"><br></p>
+<p class="p1">document.getElementById(“glory”).innerText=glory;</p>
+<p class="p1">document.getElementById(“Navaneeth”).innerText=navaneeth;</p>
+<p class="p2"><br></p>
+<p class="p1">let selectedDate="";</p>
+<p class="p2"><br></p>
+<p class="p1">function showCalendar(){</p>
+<p class="p1">switchPage("page1","page2");</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">function goActivities(){</p>
+<p class="p2"><br></p>
+<p class="p1">selectedDate=</p>
+<p class="p1">document.getElementById("datePicker").value;</p>
+<p class="p2"><br></p>
+<p class="p1">if(!selectedDate){</p>
+<p class="p1">alert("Please select a date <span class="s1">❤️</span>");</p>
+<p class="p1">return;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">switchPage("page2","page3");</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">function finish(activity){</p>
+<p class="p2"><br></p>
+<p class="p1">switchPage("page3","page4");</p>
+<p class="p2"><br></p>
+<p class="p1">document.getElementById("result").innerHTML=</p>
+<p class="p1">`</p>
+<p class="p1"><span class="s1">❤️</span> Thank You ${glory} <span class="s1">❤️</span></p>
+<p class="p1">&lt;br&gt;&lt;br&gt;</p>
+<p class="p1">We officially have a date!</p>
+<p class="p1">&lt;br&gt;&lt;br&gt;</p>
+<p class="p1"><span class="s1">📅</span> ${selectedDate}</p>
+<p class="p1">&lt;br&gt;</p>
+<p class="p1"><span class="s1">✨</span> ${activity}</p>
+<p class="p1">&lt;br&gt;&lt;br&gt;</p>
+<p class="p1">Can't wait to spend this time with you.</p>
+<p class="p3">🥰❤️</p>
+<p class="p1">`;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">function switchPage(current,next){</p>
+<p class="p1">document.getElementById(current)</p>
+<p class="p1">.classList.remove("active");</p>
+<p class="p2"><br></p>
+<p class="p1">document.getElementById(next)</p>
+<p class="p1">.classList.add("active");</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">/* RUN AWAY NO BUTTON */</p>
+<p class="p2"><br></p>
+<p class="p1">const noBtn=document.getElementById("noBtn");</p>
+<p class="p2"><br></p>
+<p class="p1">noBtn.addEventListener("mouseover",()=&gt;{</p>
+<p class="p2"><br></p>
+<p class="p1">const x=Math.random()*</p>
+<p class="p1">(window.innerWidth-120);</p>
+<p class="p2"><br></p>
+<p class="p1">const y=Math.random()*</p>
+<p class="p1">(window.innerHeight-100);</p>
+<p class="p2"><br></p>
+<p class="p1">noBtn.style.position="absolute";</p>
+<p class="p1">noBtn.style.left=x+"px";</p>
+<p class="p1">noBtn.style.top=y+"px";</p>
+<p class="p2"><br></p>
+<p class="p1">});</p>
+<p class="p2"><br></p>
+<p class="p1">/* FLOATING HEARTS */</p>
+<p class="p2"><br></p>
+<p class="p1">setInterval(()=&gt;{</p>
+<p class="p2"><br></p>
+<p class="p1">const heart=document.createElement("div");</p>
+<p class="p2"><br></p>
+<p class="p1">heart.className="heart";</p>
+<p class="p1">heart.innerHTML="<span class="s1">❤️</span>";</p>
+<p class="p2"><br></p>
+<p class="p1">heart.style.left=</p>
+<p class="p1">Math.random()*100+"vw";</p>
+<p class="p2"><br></p>
+<p class="p1">heart.style.fontSize=</p>
+<p class="p1">(Math.random()*20+15)+"px";</p>
+<p class="p2"><br></p>
+<p class="p1">document.body.appendChild(heart);</p>
+<p class="p2"><br></p>
+<p class="p1">setTimeout(()=&gt;{</p>
+<p class="p1">heart.remove();</p>
+<p class="p1">},8000);</p>
+<p class="p2"><br></p>
+<p class="p1">},300);</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;/script&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;/body&gt;</p>
+<p class="p1">&lt;/html&gt;</p>
+</body>
+</html>
